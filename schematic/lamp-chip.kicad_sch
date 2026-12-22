@@ -658,6 +658,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "LEDs are OSRAM DURIS® E 2835, e.g. Q65113A8535 warm white"
+		(exclude_from_sim no)
+		(at 102.108 66.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "063728e5-1b7c-4209-884b-3b5a215c9078")
+	)
 	(junction
 		(at 102.87 38.1)
 		(diameter 0)
